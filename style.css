@@ -1,0 +1,111 @@
+h1,
+#content,
+#name {
+    align-content: center;
+    text-align: center;
+}
+
+#head {
+    display: flex;
+    justify-content: center;
+    margin-top: 4rem;
+
+}
+
+.two {
+    margin-top: 3rem;
+}
+
+#tabs {
+    display: flex;
+    justify-content: space-around;
+
+}
+
+.card {
+    border: 2px solid rgba(255, 255, 255, 0.1);
+    height: 100px;
+    width: 250px;
+    text-align: center;
+    margin-top: 3rem;
+    border-radius: 2rem;
+    background-color: rgba(255, 255, 255, 0.06);
+    backdrop-filter: blur(12px);
+
+}
+
+#name {
+    margin-top: 3rem;
+}
+
+.btn:hover {
+    transform: scale(1.1);
+    background: #6a5ce0;
+}
+
+body {
+    font-family: sans-serif;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #0f0c29, #302b63, #24243e);
+}
+
+.first {
+    color: rgba(255, 255, 255, 0.35);
+    letter-spacing: 0.1em;
+}
+
+.sec,
+.one {
+    color: white;
+    letter-spacing: 0.5px;
+
+}
+
+
+.two {
+    color: rgba(255, 255, 255, 0.5);
+    letter-spacing: 0.05em;
+}
+
+h3 {
+    color: white;
+}
+
+.btn {
+    background: #7c6cf5;
+    color: white;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 0 12px 12px 0;
+    font-size: 14px;
+    cursor: pointer;
+    font-weight: 500;
+}
+
+#city::placeholder {
+    color: rgba(255, 255, 255, 0.3);
+}
+
+h1 {
+    color: rgba(255, 255, 255, 0.5);
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    margin-top: 2rem;
+
+}
+
+.location {
+    color: rgba(255, 255, 255, 0.4);
+}
+
+#city {
+    background: rgba(255, 255, 255, 0.08);
+    color: white;
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    border-right: none;
+    border-radius: 12px 0 0 12px;
+    outline: none;
+    padding: 10px 16px;
+    font-size: 14px;
+    width: 220px;
+}

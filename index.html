@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather Detector</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div>
+        <h1>Weather Detector</h1>
+    </div>
+    <div id="head">
+        <div>
+            <input type="text" placeholder="Enter city name" id="city">
+        </div>
+        <div>
+            <button class="btn">Search</button>
+        </div>
+    </div>
+    <div id="name">
+        <h3 id="reign"></h3>
+        <p class="location" id="state"></p>
+    </div>
+    <div id="content">
+        <h2 class="one" id="temp"><sup></sup></h2>
+        <p class="two" id="condition"></p>
+    </div>
+    <div id="tabs">
+        <div class="card">
+            <p class="first">HUMIDITY</p>
+            <p class="sec" id="humidity"></p>
+        </div>
+        <div class="card">
+            <p class="first">WIND</p>
+            <p class="sec" id="wind"></p>
+        </div>
+        <div class="card">
+            <p class="first">FEELS LIKE</p>
+            <p class="sec" id="feelslike"><sup></sup></p>
+        </div>
+    </div>
+    <script src="script.js"></script>
+
+</body>
+
+</html>
